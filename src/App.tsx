@@ -1,4 +1,3 @@
-import FireCursor from "./components/FireCursor";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import CameraRig from "./components/CameraRig";
@@ -36,7 +35,7 @@ function App() {
       "
     >
 
-      <FireCursor />
+     
 
       <SocialLinks />
 
